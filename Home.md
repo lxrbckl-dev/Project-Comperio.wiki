@@ -1,7 +1,5 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project Comperio
+> Social network analysis tool.
 
 ---
 ### Why it's discontinued?
