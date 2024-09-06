@@ -1,5 +1,5 @@
 # Project Comperio
-> Social network analysis tool.
+> Social network analysis tool for Instagram.
 
 ---
 
